@@ -1,3 +1,5 @@
+
+
 # EmojiGenerator
 ## (!) Looking for the english translation? Click [here](https://github.com/barealek/emojigenerator/tree/english)!
 
@@ -23,6 +25,6 @@ Her er et par eksempler på, hvad man kan lave med programmet. Ikonerne er fra F
 ---
 
 Hvis du har lyst til selv at compile programmet, skal du installere Python (>3.9), MinGW-w64 samt GTK3 toolkittet.
-Derefter kan du klone programmet fra GitHub, redigere i det hvis du ønsker, og så compile det.
+Derefter kan du klone programmet fra GitHub, redigere i det hvis du ønsker, og så compile det ved at køre `build.sh`.
 
 Hvis du ønsker at bidrage til projektet er du velkommen til at åbne en pull request.
